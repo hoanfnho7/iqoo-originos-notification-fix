@@ -66,20 +66,40 @@ Hãy làm đủ 4 bước dưới đây cho **những app thực sự cần nổ
 > **Mẹo giữ pin:** Đừng bật bừa cho game, TikTok, app xem phim hay app mua sắm ít dùng. Bật cho khoảng 10–15 app quan trọng là máy vừa nổ tin chuẩn vừa không tốn pin.
 
 ### Bước 1: Cho app chạy nền thoải mái (Quan trọng nhất)
-- Vào **Cài đặt → Pin → Quản lý tiêu thụ điện năng nền** *(hoặc nhấn giữ biểu tượng app ngoài màn hình → chọn **Thông tin ứng dụng → Pin**)*.
-- Đổi từ *Điều khiển thông minh* sang **Cho phép tiêu thụ điện năng nền cao / Không hạn chế**.
+- Vào **Cài đặt → Pin → Kiểm soát pin dưới nền** *(hoặc nhấn giữ biểu tượng app ngoài màn hình → **Thông tin ứng dụng → Pin**)*.
+- Chọn từng app cần báo tin → đổi từ *Kiểm soát pin thông minh dưới nền* sang **Cho phép sử dụng pin ngầm**.
 - *Tác dụng:* Đưa app vào danh sách ưu tiên, hết bị đóng băng khi chạy nền và được nâng hạng lên mức cao nhất (`bucket=5`).
-- Nhớ kiểm tra và bật luôn cho **Dịch vụ Google Play (`Google Play Services`)** nếu thấy có trong danh sách.
+- Nhớ kiểm tra và bật luôn cho **Dịch vụ Google Play (`Google Play Services`)** nếu có, và bật cho **Google Photos (`Ảnh`)** nếu bạn cần tự động sao lưu ảnh chụp ngầm.
 
-### Bước 2: Bật đủ 2 quyền tự khởi chạy trong Quản lý quyền
-Vào **Cài đặt → Quyền riêng tư → Quản lý quyền** *(hoặc nhấn giữ biểu tượng từng app → **Thông tin ứng dụng → Quyền**)*:
-1. **Tự khởi chạy (Autostart):** Bật cho toàn bộ các app chat / mail / ngân hàng cần báo tin.
-2. **Khởi chạy liên kết (Associated startup):** Bật luôn cho các app đó để dịch vụ Google có quyền đánh thức app dậy ngay khi có tin nhắn mới.
-3. **Cửa sổ nổi / Hiển thị trên ứng dụng khác:** Bật nếu bạn hay dùng bong bóng chat hoặc nhận cuộc gọi đến.
+<table>
+  <tr>
+    <td align="center"><img src="assets/01-pin-trang-chinh.png" width="240" alt="Cài đặt Pin" /><br/><sub>1. Cài đặt → Pin</sub></td>
+    <td align="center"><img src="assets/02-kiem-soat-pin-duoi-nen.png" width="240" alt="Kiểm soát pin dưới nền" /><br/><sub>2. Kiểm soát pin dưới nền</sub></td>
+    <td align="center"><img src="assets/03-cho-phep-su-dung-pin-ngam.png" width="240" alt="Cho phép sử dụng pin ngầm" /><br/><sub>3. Chọn "Cho phép sử dụng pin ngầm"</sub></td>
+  </tr>
+</table>
+
+### Bước 2: Bật đủ quyền khởi chạy trong Quản lý quyền
+Vào **Cài đặt → Quyền riêng tư → Quản lý quyền** → chuyển sang tab **Quyền** *(hoặc nhấn giữ biểu tượng từng app → **Thông tin ứng dụng → Quyền**)*:
+1. **Tự động khởi động (`Autostart`):** Bật cho toàn bộ các app chat / mail / ngân hàng cần báo tin.
+2. **Khởi động liên kết (`Associated startup`):** Bật luôn cho các app đó để dịch vụ Google có quyền đánh thức app dậy ngay khi có tin nhắn mới.
+3. **Cửa sổ nổi** / **Cửa sổ bật lên dưới nền** / **Hiển thị trên màn hình khóa**: Bật nếu bạn hay dùng bong bóng chat hoặc nhận cuộc gọi đến.
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/04-quan-ly-quyen-tab-quyen.png" width="260" alt="Quản lý quyền - Tab Quyền" /><br/><sub>Tab "Quyền" trong Quản lý quyền</sub></td>
+    <td align="center"><img src="assets/05-tu-dong-khoi-dong.png" width="260" alt="Tự động khởi động" /><br/><sub>Bật "Tự động khởi động" cho app cần giữ sống</sub></td>
+  </tr>
+</table>
 
 ### Bước 3: Tắt bóp pin lúc ngủ & tự dọn rác nền
-- Vào **Cài đặt → Pin:** Tắt mục **Tối ưu hóa chế độ chờ khi ngủ** *(Sleep standby optimization)*.
-- Nếu máy bạn có ứng dụng bảo mật/dọn dẹp hệ thống (hoặc mục tự động tối ưu trong Cài đặt Pin), hãy kiểm tra tắt chế độ tự động dọn app chạy nền ban đêm.
+- Vào **Cài đặt → Pin → Quản lý tiết kiệm pin** → kéo xuống dưới cùng mục **Chiến lược tối ưu hóa hệ thống** → tắt **Tối ưu hóa chế độ chờ khi ngủ** *(Sleep standby optimization)*.
+- Nếu máy có mục tự động dọn dẹp app chạy nền ban đêm thì tắt đi.
+
+<p align="center">
+  <img src="assets/06-toi-uu-hoa-che-do-cho-khi-ngu.png" width="260" alt="Tắt tối ưu hóa chế độ chờ khi ngủ" /><br/>
+  <sub>Tắt "Tối ưu hóa chế độ chờ khi ngủ" dưới cuối trang Quản lý tiết kiệm pin</sub>
+</p>
 
 ### Bước 4: Khóa đa nhiệm cho các app nhắn tin chính
 - Mở sẵn các app cần giữ sống (Zalo, Messenger, Telegram, Discord, SeaTalk...).
@@ -127,9 +147,13 @@ Nhiều bạn làm đủ hết rồi mà **riêng Gmail vẫn im lìm**, thực 
 
 1. **Chỉnh ở cài đặt máy:**
    - Nhấn giữ icon **Gmail → Thông tin ứng dụng → Thông báo**:
-     - Bật **Hiển thị trên màn hình khóa**.
-     - Bật **Thông báo nổi / Biểu ngữ** (để đang dùng máy vẫn thấy thư nhảy xuống).
+     - Bật **Thông báo trên màn hình khóa** và **Thông báo nổi** (như hình bên dưới; có thể bật thêm *Hiển thị chi tiết thông báo trên màn hình khóa* nếu muốn đọc luôn nội dung).
      - Kéo xuống bấm vào từng mục **Thư** của **từng tài khoản email** bạn đang đăng nhập → nâng mức độ ưu tiên lên **Cao** và bật **Rung**, **Hiển thị nổi**.
+
+<p align="center">
+  <img src="assets/07-thong-bao-gmail.png" width="260" alt="Cài đặt thông báo Gmail" /><br/>
+  <sub>Tick đủ "Thông báo trên màn hình khóa" và "Thông báo nổi" cho Gmail</sub>
+</p>
 2. **Chỉnh bên trong ứng dụng Gmail:**
    - Mở **Gmail → Cài đặt → chọn từng tài khoản email**:
      - Mục **Thông báo:** Chọn **Tất cả** *(đừng để "Chỉ ưu tiên cao" nếu bạn muốn mail nào cũng báo)*.
@@ -150,7 +174,12 @@ adb shell am start -a android.settings.MANAGE_APP_USE_FULL_SCREEN_INTENT -d pack
 # Mở cho SeaTalk (hoặc thay bằng tên gói app khác)
 adb shell am start -a android.settings.MANAGE_APP_USE_FULL_SCREEN_INTENT -d package:com.seagroup.seatalk
 ```
-*(Nếu mở lên thấy công tắc đang bật sẵn rồi thì kệ, không cần chỉnh thêm).*
+*(Nếu mở lên thấy công tắc đang bật sẵn như hình dưới thì giữ nguyên, không cần chỉnh thêm).*
+
+<p align="center">
+  <img src="assets/08-thong-bao-toan-man-hinh.png" width="260" alt="Thông báo toàn màn hình cho Zalo" /><br/>
+  <sub>Màn hình cấp quyền "Thông báo toàn màn hình" cho cuộc gọi đến</sub>
+</p>
 
 ### 2. Đừng vuốt tay xóa app chat trong đa nhiệm!
 Đây là bẫy mà 90% người dùng dính:
