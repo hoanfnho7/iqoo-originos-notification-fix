@@ -1,0 +1,10 @@
+# Secrets & local configs
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+keystore.properties
+local.properties
