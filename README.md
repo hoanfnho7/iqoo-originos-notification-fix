@@ -145,20 +145,21 @@ adb shell cmd appops set <ten_goi_app> RUN_ANY_IN_BACKGROUND allow
 
 Nhiều bạn làm đủ hết rồi mà **riêng Gmail vẫn im lìm**, thực chất thư đã về máy nhưng ROM đang ẩn không cho hiện lên. Làm đúng 2 chỗ sau là xong:
 
-1. **Chỉnh ở cài đặt máy:**
-   - Nhấn giữ icon **Gmail → Thông tin ứng dụng → Thông báo**:
-     - Bật **Thông báo trên màn hình khóa** và **Thông báo nổi** (như hình bên dưới; có thể bật thêm *Hiển thị chi tiết thông báo trên màn hình khóa* nếu muốn đọc luôn nội dung).
-     - Kéo xuống bấm vào từng mục **Thư** của **từng tài khoản email** bạn đang đăng nhập → nâng mức độ ưu tiên lên **Cao** và bật **Rung**, **Hiển thị nổi**.
+### 1. Chỉnh ở cài đặt máy
+- Nhấn giữ icon **Gmail → Thông tin ứng dụng → Thông báo**:
+  - Bật **Thông báo trên màn hình khóa** và **Thông báo nổi** (như hình bên dưới; có thể bật thêm *Hiển thị chi tiết thông báo trên màn hình khóa* nếu muốn đọc luôn nội dung).
+  - Kéo xuống bấm vào từng mục **Thư** của **từng tài khoản email** bạn đang đăng nhập → nâng mức độ ưu tiên lên **Cao** và bật **Rung**, **Hiển thị nổi**.
 
 <p align="center">
   <img src="assets/07-thong-bao-gmail.png" width="260" alt="Cài đặt thông báo Gmail" /><br/>
   <sub>Tick đủ "Thông báo trên màn hình khóa" và "Thông báo nổi" cho Gmail</sub>
 </p>
-2. **Chỉnh bên trong ứng dụng Gmail:**
-   - Mở **Gmail → Cài đặt → chọn từng tài khoản email**:
-     - Mục **Thông báo:** Chọn **Tất cả** *(đừng để "Chỉ ưu tiên cao" nếu bạn muốn mail nào cũng báo)*.
-     - Mục **Thông báo hộp thư đến:** Tích chọn **Thông báo cho từng thư** *(nếu bỏ tick ô này, chỉ cần có 1 mail cũ chưa đọc nằm trên thanh thông báo là mọi mail mới gửi tới sau đó sẽ im bặt không kêu nữa)*.
-     - Vào **Quản lý nhãn** để bật thông báo cho các nhãn phụ (như *Cập nhật*, *Mạng xã hội*...) nếu công việc cần.
+
+### 2. Chỉnh bên trong ứng dụng Gmail
+- Mở **Gmail → Cài đặt → chọn từng tài khoản email**:
+  - Mục **Thông báo:** Chọn **Tất cả** *(đừng để "Chỉ ưu tiên cao" nếu bạn muốn mail nào cũng báo)*.
+  - Mục **Thông báo hộp thư đến:** Tích chọn **Thông báo cho từng thư** *(nếu bỏ tick ô này, chỉ cần có 1 mail cũ chưa đọc nằm trên thanh thông báo là mọi mail mới gửi tới sau đó sẽ im bặt không kêu nữa)*.
+  - Vào **Quản lý nhãn** để bật thông báo cho các nhãn phụ (như *Cập nhật*, *Mạng xã hội*...) nếu công việc cần.
 
 ---
 
